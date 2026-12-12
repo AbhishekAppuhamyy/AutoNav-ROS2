@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.yaml text eol=lf
+*.xml text eol=lf
+*.sdf text eol=lf
+*.world text eol=lf
+*.rviz text eol=lf
+*.pgm binary
+*.npz binary
+*.pdf binary
+*.docx binary
+*.png binary

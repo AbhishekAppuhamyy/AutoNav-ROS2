@@ -1,0 +1,13 @@
+Method,Trial,Goal,Goal_x,Goal_y,Start_x,Start_y,Success,Status,Time_s,Path_Length_m,Collisions,Min_Clearance_m
+Nav2 (Dijkstra),1,Goal 1 (Corridor Junction),-0.25,-0.75,-0.750,-1.250,1,4,7.30,0.902,0,0.139
+Nav2 (Dijkstra),1,Goal 2 (Central Passage),0.75,0.75,-0.389,-0.751,1,4,34.80,6.036,0,0.143
+Nav2 (Dijkstra),1,Goal 3 (Far Maze Destination),1.25,1.25,0.765,0.882,1,4,6.10,0.789,0,0.180
+Nav2 (A*),1,Goal 1 (Corridor Junction),-0.25,-0.75,-0.750,-1.250,1,4,7.50,0.813,0,0.133
+Nav2 (A*),1,Goal 2 (Central Passage),0.75,0.75,-0.397,-0.737,1,4,35.10,6.080,0,0.145
+Nav2 (A*),1,Goal 3 (Far Maze Destination),1.25,1.25,0.778,0.877,1,4,6.40,0.839,0,0.173
+Custom A*,1,Goal 1 (Corridor Junction),-0.25,-0.75,-0.750,-1.250,1,4,4.30,0.682,0,0.120
+Custom A*,1,Goal 2 (Central Passage),0.75,0.75,-0.345,-0.755,1,4,26.40,5.088,0,0.120
+Custom A*,1,Goal 3 (Far Maze Destination),1.25,1.25,0.758,0.847,1,4,4.40,0.687,0,0.120
+Deep Q-Learning (DQN),1,Goal 1 (Corridor Junction),-0.25,-0.75,-0.750,-1.250,1,4,6.60,0.692,0,0.120
+Deep Q-Learning (DQN),1,Goal 2 (Central Passage),0.75,0.75,-0.350,-0.793,1,4,41.20,5.103,0,0.120
+Deep Q-Learning (DQN),1,Goal 3 (Far Maze Destination),1.25,1.25,0.706,0.851,1,4,6.40,0.731,0,0.120
